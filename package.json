@@ -3,6 +3,7 @@
   "version": "1.0.0",
   "description": "Hunter's shareable ESLint config.",
   "author": "Hunter Parcells",
+  "license": "MIT",
   "type": "module",
   "exports": {
     ".": "./dist/index.js",
@@ -11,6 +12,9 @@
   "files": [
     "dist"
   ],
+  "engines": {
+    "node": "^20.19.0 || ^22.13.0 || >=24"
+  },
   "scripts": {
     "build": "tsc",
     "prepare": "npm run build"
@@ -18,7 +22,7 @@
   "keywords": [],
   "peerDependencies": {
     "eslint": "^10.0.0",
-    "eslint-config-next": ">=16",
+    "eslint-config-next": ">=16.4.0",
     "typescript": ">=4.8.4 <6.1.0"
   },
   "devDependencies": {
@@ -36,5 +40,9 @@
     "eslint-config-next": {
       "optional": true
     }
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/hparcells/eslint-config-hunterparcells.git"
   }
 }
