@@ -4,7 +4,10 @@
   "description": "Hunter's shareable ESLint config.",
   "author": "Hunter Parcells",
   "type": "module",
-  "exports": "./dist/index.js",
+  "exports": {
+    ".": "./dist/index.js",
+    "./next": "./dist/next.js"
+  },
   "files": [
     "dist"
   ],
@@ -14,10 +17,24 @@
   },
   "keywords": [],
   "peerDependencies": {
-    "eslint": ">=9"
+    "eslint": "^10.0.0",
+    "eslint-config-next": ">=16",
+    "typescript": ">=4.8.4 <6.1.0"
   },
   "devDependencies": {
     "eslint": "^10.17.0",
+    "eslint-config-next": "^16.5.3",
     "typescript": "~6.0.3"
+  },
+  "dependencies": {
+    "@eslint/js": "^10.0.1",
+    "@typescript-eslint/eslint-plugin": "^8.77.0",
+    "@typescript-eslint/parser": "^8.77.0",
+    "globals": "^17.15.1"
+  },
+  "peerDependenciesMeta": {
+    "eslint-config-next": {
+      "optional": true
+    }
   }
 }
