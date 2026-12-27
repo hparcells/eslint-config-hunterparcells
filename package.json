@@ -1,0 +1,23 @@
+{
+  "name": "eslint-config-hunterparcells",
+  "version": "1.0.0",
+  "description": "Hunter's shareable ESLint config.",
+  "author": "Hunter Parcells",
+  "type": "module",
+  "exports": "./dist/index.js",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "prepare": "npm run build"
+  },
+  "keywords": [],
+  "peerDependencies": {
+    "eslint": ">=9"
+  },
+  "devDependencies": {
+    "eslint": "^10.17.0",
+    "typescript": "~6.0.3"
+  }
+}
