@@ -19,7 +19,7 @@ const config = defineConfig([
       'array-callback-return': ['error'],
       'no-await-in-loop': ['error'],
       'no-constructor-return': ['error'],
-      'no-duplicate-imports': ['error', { allowSeparateTypeImports: true}],
+      'no-duplicate-imports': ['error', { allowSeparateTypeImports: true }],
       'no-inner-declarations': ['error'],
       'no-promise-executor-return': ['error'],
       'no-self-compare': ['error'],
